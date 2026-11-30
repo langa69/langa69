@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="244" viewBox="0 0 960 244" role="img">
+  <title>Arthur Langa</title>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="70%">
+      <stop stop-color="#f4f7ff"/>
+      <stop offset="1" stop-color="#eaf4f5"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.35" fill="#88a7be" opacity=".35"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="242" rx="25" fill="url(#background)" stroke="#c8d7e1" stroke-width="2"/>
+  <rect x="573" y="23" width="357" height="198" fill="url(#dots)"/>
+  <path d="M 599,161 H 659 Q 675,161 675,145 V 95 Q 675,81 691,81 H 744 M 675,124 H 745 M 763,124 H 812 Q 828,124 828,108 V 79 Q 828,65 844,65 H 901 M 828,124 V 161 Q 828,176 845,176 H 895"
+        fill="none" stroke="#58799d" stroke-opacity=".72" stroke-width="2.5"/>
+  <circle cx="599" cy="161" r="5" fill="#166d72"/>
+  <circle cx="744" cy="81" r="5" fill="#166d72"/>
+  <circle cx="901" cy="65" r="5" fill="#166d72"/>
+  <circle cx="895" cy="176" r="5" fill="#166d72"/>
+  <rect x="745" y="100" width="83" height="49" rx="12" fill="#eaf2ff" stroke="#27658a" stroke-width="2"/>
+  <path d="m 772,115 -10,10 10,10 m 30,-20 10,10 -10,10 m -22,3 13,-26"
+        fill="none" stroke="#27658a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 56,65 H 95" stroke="#166d72" stroke-width="4" stroke-linecap="round"/>
+  <text x="54" y="138" fill="#16243d" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="68" font-weight="700">Arthur Langa</text>
+  <text x="57" y="179" fill="#435875" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="25">@langa69</text>
+</svg>
