@@ -18,7 +18,6 @@ Python · C# · ASP.NET Core · REST APIs · SQLite · MCP · Git and GitHub
 
 - [Lean Memory](https://github.com/langa69/lean-memory) — An MCP server that stores task summaries in SQLite so coding assistants can pick up where they left off across conversations.
 - [PlanetOverview](https://github.com/nicoopi/PlanetOverview) — A dashboard for weather, news, and exchange rates by country. I contributed to API integrations and authentication.
-- [chatbot-python](https://github.com/langa69/chatbot-python) — A Python chatbot built to practice programming fundamentals and API integration.
 - **iPhone Notes Project** — A personal project for taking notes on my phone.
 
 ## Where to find me
